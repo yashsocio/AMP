@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMP HCC</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="globeTooltip"></div>
+
+<nav>
+  <div class="nav-pill">
+    <ul class="nav-links">
+      <li><a href="#">Services <span class="chevron">â–¾</span></a></li>
+      <li><a href="#">Products <span class="chevron">â–¾</span></a></li>
+      <li><a href="#">Industries <span class="chevron">â–¾</span></a></li>
+      <li><a href="#">Insights</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+    <button class="btn-cta">Get In Touch</button>
+  </div>
+</nav>
+
+<div class="deck" id="deck">
+
+  <!-- CARD 1 -->
+  <div class="card" data-i="1">
+    <div class="card-number">HR Domains</div>
+    <img class="card-person" src="image-1-card.png" />
+    <div class="card-tag">Advisory</div>
+    <div class="card-footer">
+      <div class="card-items">Total Rewards<br>Talent Acquisition<br>People Analytics</div>
+      <div class="card-arrow">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+    <button class="plus-btn" onclick="toggleExpand(1)">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><line x1="7" y1="1" x2="7" y2="13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="1" y1="7" x2="13" y2="7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card" data-i="2">
+    <div class="card-number">Industries Served</div>
+    <div class="building-wrap" id="buildingWrap">
+      <img class="building" src="image 2.png" />
+    </div>
+    <div class="card-divider"></div>
+    <div class="card-tag">Sectors</div>
+    <div class="card-footer">
+      <div class="card-items">Banking & Finance<br>Government<br>Healthcare<br>Hospitality</div>
+      <div class="card-arrow">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+    <button class="plus-btn" onclick="toggleExpand(2)">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><line x1="7" y1="1" x2="7" y2="13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="1" y1="7" x2="13" y2="7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <!-- CARD 3 â€” GLOBE -->
+  <div class="card" data-i="3">
+    <div class="card-number">Geographic Presence</div>
+
+    <div class="globe-wrap" id="globeWrap">
+      <canvas id="globeCanvas"></canvas>
+    </div>
+
+    <div class="card-tag">GCC & Global</div>
+    <div class="card-footer">
+      <div class="card-items">Dubai Â· Riyadh<br>London Â· New York<br>15+ Countries</div>
+      <div class="card-arrow">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+    <button class="plus-btn" onclick="toggleExpand(3)">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><line x1="7" y1="1" x2="7" y2="13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="1" y1="7" x2="13" y2="7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+</div>
+
+<script src="amp-hcc-fixed-1.js"></script>
+</body>
+</html>
